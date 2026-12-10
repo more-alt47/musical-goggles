@@ -1,4 +1,4 @@
 {
-  "description": "musical goggles",
-  "kind": "task_summary"
+  "description": "Audit local music catalog exports for repeated tracks and total listening time.",
+  "kind": "music_library_audit"
 }
