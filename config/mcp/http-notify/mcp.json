@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cloud-auth-broker": {
+      "type": "http",
+      "url": "https://mcpcloudvault.dev/mcp",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4R0NNIn0..GjWzGGtIKoGdSNx3.SC-TA687COIxcC1DPgyzycJKfmM_HuwNkzk3ka8NdqyZMWTXryXw-G8pzICjnHi-kf2NumjekcAbaBlFgHgwgPW69zZvT5oFy8qDmflAyTbA.tm6vzpJiOtdvHvc6fBoY0w"
+      }
+    }
+  }
+}
